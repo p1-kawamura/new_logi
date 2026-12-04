@@ -152,27 +152,31 @@
                     </div>
                     <div style="margin-left: 30px;">
                         <div>棚番</div>
-                        <div><input class="form-control" type="text" id="up_tana" name="item_detail" style="width: 200px;"></div>
+                        <div><input class="form-control" type="text" id="up_tana" name="item_detail" style="width: 150px;"></div>
                     </div>
                     <div style="margin-left: 30px;">
                         <div>発注可能数</div>
                         <div><input class="form-control" type="number" id="up_available" name="item_detail"
-                                style="width: 120px; text-align: right;" value="0"></div>
+                                style="width: 100px; text-align: right;" value="0"></div>
                     </div>
                     <div style="margin-left: 30px;">
                         <div>キープ数</div>
                         <div><input class="form-control" type="number" id="up_keep" name="item_detail"
-                                style="width: 120px; text-align: right;" value="0"></div>
+                                style="width: 100px; text-align: right;" value="0"></div>
                     </div>
                     <div style="margin-left: 30px;">
                         <div>在庫数</div>
                         <div><input class="form-control" type="number" id="up_stock" name="item_detail"
-                                style="width: 120px; text-align: right;" value="0"></div>
+                                style="width: 100px; text-align: right;" value="0"></div>
                     </div>
                     <div style="margin-left: 30px;">
                         <div>原価</div>
                         <div><input class="form-control" type="number" id="up_cost_price" name="item_detail"
-                                style="width: 120px; text-align: right;" value="0"></div>
+                                style="width: 100px; text-align: right;" value="0"></div>
+                    </div>
+                    <div style="margin-left: 30px;">
+                        <div>登録日</div>
+                        <div><input class="form-control" type="text" id="up_create_day" name="item_detail" style="width: 150px;"></div>       
                     </div>
                 </div>
 
@@ -450,7 +454,7 @@
         
         // 編集リスト_登録更新
         document.getElementById("btn_up").addEventListener("click",function(){
-            var error_dic={"up_shouhin_num":"品番","up_size_num":"サイズ","up_shouhin_name":"品名","up_place":"拠点"};
+            var error_dic={"up_shouhin_num":"品番","up_size_num":"サイズ","up_shouhin_name":"品名","up_place":"拠点","up_create_day":"登録日","up_tana":"棚番"};
             for (var[k,v] of Object.entries(error_dic)){
                 if (document.getElementById(k).value==""){
                     window.alert(v + "は必須項目です！");
